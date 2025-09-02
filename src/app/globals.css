@@ -1,0 +1,267 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  /* Modern Theme (Default) */
+  :root {
+    --background: 240 10% 95%; /* Slightly darker light gray */
+    --foreground: 220 10% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 10% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 10% 20%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 47.4% 11.2%;
+    --radius: 0.5rem;
+    --chart-1: 220 70% 50%;
+    --chart-2: 340 82% 60%;
+    --chart-3: 45 93% 55%;
+    --chart-4: 160 60% 45%;
+    --chart-5: 280 70% 55%;
+    --chat-bg-gradient: linear-gradient(to bottom, hsl(var(--card)), hsl(var(--background)));
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 210 40% 98%;
+    --card: 224 71% 4%;
+    --card-foreground: 210 40% 98%;
+    --popover: 224 71% 4%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 217.2 91.2% 59.8%;
+  }
+
+  [data-theme='general'] {
+    --background: 225 45% 12%; /* Dark slate blue */
+    --foreground: 220 20% 95%; /* Light gray */
+    --card: 225 45% 12%; /* SAME as background */
+    --card-foreground: 220 20% 95%;
+    --popover: 224 35% 18%;
+    --popover-foreground: 220 20% 95%;
+    --primary: 231 48% 58%; /* Lavender blue from sidebar */
+    --primary-foreground: 220 20% 98%;
+    --secondary: 226 44% 31%; /* Muted indigo */
+    --secondary-foreground: 220 20% 95%;
+    --muted: 226 44% 25%;
+    --muted-foreground: 220 15% 65%;
+    --accent: 231 48% 58%;
+    --accent-foreground: 220 20% 98%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 226 44% 28%;
+    --input: 226 44% 28%;
+    --ring: 231 48% 58%;
+    --radius: 0.5rem;
+    --chart-1: 231 70% 70%;
+    --chart-2: 350 82% 70%;
+    --chart-3: 30 93% 65%;
+    --chart-4: 170 60% 55%;
+    --chart-5: 290 70% 65%;
+    --chat-bg-gradient: linear-gradient(to bottom, hsl(var(--muted)), hsl(var(--background)));
+  }
+  
+  [data-theme='emerald'] {
+    --background: 164 80% 25%;
+    --foreground: 164 100% 10%;
+    --card: 164 50% 90%;
+    --card-foreground: 164 100% 10%;
+    --popover: 164 50% 35%;
+    --popover-foreground: 160 20% 95%;
+    --primary: 164 50% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 164 50% 35%;
+    --secondary-foreground: 160 20% 95%;
+    --muted: 164 50% 85%;
+    --muted-foreground: 164 50% 30%;
+    --accent: 164 80% 65%;
+    --accent-foreground: 164 100% 10%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 164 50% 55%;
+    --input: 164 50% 80%;
+    --ring: 164 50% 55%;
+    --radius: 0.5rem;
+    --chart-1: 220 70% 70%;
+    --chart-2: 340 82% 70%;
+    --chart-3: 45 93% 65%;
+    --chart-4: 190 60% 75%;
+    --chart-5: 280 70% 75%;
+    --chat-bg-gradient: linear-gradient(to bottom, hsl(var(--card)), hsl(var(--muted)));
+  }
+
+  [data-theme='vintage'] {
+    --background: 220 15% 20%; /* Dark slate gray */
+    --foreground: 220 10% 85%;
+    --card: 220 15% 25%;
+    --card-foreground: 220 10% 85%;
+    --card-color: #3e4c5f;
+    --popover: 220 15% 15%;
+    --popover-foreground: 220 10% 85%;
+    --primary: 200 60% 60%;
+    --primary-foreground: 220 10% 10%;
+    --secondary: 220 15% 35%;
+    --secondary-foreground: 220 10% 85%;
+    --muted: 220 15% 30%;
+    --muted-foreground: 220 10% 65%;
+    --accent: 200 60% 60%;
+    --accent-foreground: 220 10% 10%;
+    --destructive: 0 60% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 15% 35%;
+    --input: 220 15% 30%;
+    --ring: 200 60% 60%;
+    --radius: 0.75rem;
+    --chart-1: 200 70% 70%;
+    --chart-2: 340 70% 70%;
+    --chart-3: 40 80% 65%;
+    --chart-4: 160 50% 55%;
+    --chart-5: 280 60% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .pie-chart-slice:hover {
+    transform: scale(1.05) translateZ(0);
+    transform-origin: center;
+    transition: transform 0.2s ease-in-out;
+  }
+  .credit-bar {
+    background: linear-gradient(to right, #5C6BC0, #3F51B5);
+  }
+  .multi-theme-credit-bar {
+    background: linear-gradient(to right, #4f46e5, #a855f7, #ec4899);
+  }
+  [data-theme='emerald'] .credit-bar {
+    background: linear-gradient(to right, #107d65, #1faa84);
+  }
+  .animate-fade-in {
+    animation: fade-in 0.5s ease-in-out;
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Define variables for the vintage theme's shadows */
+  [data-theme='vintage'] {
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    --card-shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+    --chat-bg-gradient: linear-gradient(to bottom, hsl(var(--background)), hsl(var(--muted)));
+  }
+
+  [data-theme='vintage'].dark {
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.4);
+    --card-shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -4px rgba(0, 0, 0, 0.4);
+  }
+  
+  [data-theme='emerald'] .raised-card {
+    box-shadow: 0 0 0 1px hsla(0, 0%, 0%, 0.1);
+  }
+
+  /* Apply 3D raised look to cards for both multi and vintage themes */
+  .raised-card {
+    border-radius: 0.75rem; /* Standardize border-radius */
+    box-shadow: 
+        0 1px 2px rgba(0,0,0,0.07), 
+        0 2px 4px rgba(0,0,0,0.07), 
+        0 4px 8px rgba(0,0,0,0.07), 
+        0 8px 16px rgba(0,0,0,0.07);
+    transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+  }
+
+  .raised-card:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 
+        0 2px 4px rgba(0,0,0,0.1), 
+        0 4px 8px rgba(0,0,0,0.1), 
+        0 8px 16px rgba(0,0,0,0.1), 
+        0 16px 32px rgba(0,0,0,0.1);
+  }
+
+
+  .animate-blink {
+    animation: blink 1.5s infinite ease-in-out;
+  }
+
+  @keyframes blink {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.7;
+      transform: scale(1.01);
+    }
+  }
+  
+  .animate-blink-soft {
+    animation: blink-soft 1.5s infinite ease-in-out;
+  }
+
+  @keyframes blink-soft {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.7;
+    }
+  }
+  
+  .animate-move-up {
+    animation: move-up 0.5s ease-in-out;
+  }
+
+  @keyframes move-up {
+      from {
+          transform: translateY(100%);
+          opacity: 0;
+      }
+      to {
+          transform: translateY(0);
+          opacity: 1;
+      }
+  }
+}
